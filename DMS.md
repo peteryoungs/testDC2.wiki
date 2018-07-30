@@ -12,6 +12,8 @@ A data management strategy defines the overall framework of the program. It shou
 
 The data management strategy should describe how value will be realized from the data assets of an organization, through the collaboration of technology, business and information governance and control.
 
+<edmcouncil.org/image goes here>
+
 For a data management strategy to be effective and complete, it needs to:
 * Articulate the scope of the data management program
 * Establish the priorities for phased implementation
