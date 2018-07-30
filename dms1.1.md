@@ -1,0 +1,1 @@
+### 1.1 Data management strategy (DMS) is specified and shared with relevant stakeholders
