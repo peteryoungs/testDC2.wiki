@@ -1,7 +1,7 @@
 [Home](Home)
 1. [DC2](DC2)
    1. [DATA MANAGEMENT STRATEGY](dms)
-      1. [DMS Introduction](dmsIntroduction)
+      1. [DMS Intro](dmsIntro)
       2. [DMS Definition](dmsDefinition)
       3. [DMS Purpose](dmsPurpose)
       4. [DMS Introduction](dmsIntroduction)
