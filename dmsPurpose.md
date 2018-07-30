@@ -1,0 +1,2 @@
+## Purpose
+The purpose of developing a Data Management Strategy is to articulate the rational for the data management program. The strategy defines “why” the program is needed as well as the expected benefits, goals and objectives. The strategy also describes “how” to align and mobilize the organization in order to implement a successful data management program.
