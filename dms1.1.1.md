@@ -1,8 +1,12 @@
 #### 1.1.1 The Data Management Strategy is Developed
 
 ##### Introduction
+The data management strategy needs to be documented in collaboration with the full spectrum of business, technology and operations management.
 
 ##### Sub-Capability Objectives
+* DMS has been documented
+* DMS has been aligned with business, technology and operations
+* DMS has been published to all relevant stakeholders
 
 ##### Advice
 The data management strategy is both a statement of approach and a sales document for stakeholders. Without a formally defined and cohesive strategy, the firm’s approach to data management can become reactive. Without collaboration, the strategy can be viewed as irrelevant to the individual stakeholder
