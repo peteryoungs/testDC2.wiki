@@ -4,4 +4,4 @@ The concept of data as a foundational component of business operations has arriv
 blah
 
 # DCAM Scoring Guidance
-<table goes here>
+table goes here
