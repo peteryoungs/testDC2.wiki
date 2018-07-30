@@ -1,4 +1,4 @@
-
+## Introduction
 A Data Management Strategy defines the rationale for implementing a data management program. The Data Management Strategy can be developed at the enterprise level, at the line of business, or at the specific data domain - depending on the organizational structure and culture of the organization. The data management strategy explains what the overall program aims to achieve and identifies how the various components of the initiative fit together. A strategy accurately reflects the requirements of the data consumers in order to give confidence to stakeholders that the data management program will be valuable, practical and managed in an effective manner. A data management strategy should emphasize the importance of collaboration as well as the data challenges that result due to the interconnected nature of business processes.
 
 A data management strategy defines the overall framework of the program. It should be structured to address the core principles of data management so that critical stakeholders can understand the value of a data management program as it relates to their functions and strategic initiatives.
