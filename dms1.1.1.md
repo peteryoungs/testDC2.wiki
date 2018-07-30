@@ -33,3 +33,17 @@ The data management strategy is both a statement of approach and a sales documen
 * List of stakeholders and evidence of bi-directional feedback
 * Mapping of strategy to technical and operational capabilities (with verification)
 * Evidence that the strategy was approved and published
+
+##### Scoring
+1. Not Initiated
+* There is no data management strategy
+2. Conceptual
+* Discussions about the role, function and structure of the DMS are underway
+3. Developmental
+* The DMS concepts are being discussed in collaboration with relevant stakeholders
+4. Defined
+* The working draft of the DMS is created. The draft has been aligned with business, IT and operations. Discussions are underway with relevant stakeholders
+5. Capability Achieved
+* The DMS has been documented and published to all relevant stakeholders. The alignment of the DMS with IT, business and operations is verified
+6. Capability Enhanced
+
