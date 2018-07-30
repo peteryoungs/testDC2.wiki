@@ -35,15 +35,7 @@ The data management strategy is both a statement of approach and a sales documen
 * Evidence that the strategy was approved and published
 
 ##### Scoring
-1. Not Initiated
-* There is no data management strategy
-2. Conceptual
-* Discussions about the role, function and structure of the DMS are underway
-3. Developmental
-* The DMS concepts are being discussed in collaboration with relevant stakeholders
-4. Defined
-* The working draft of the DMS is created. The draft has been aligned with business, IT and operations. Discussions are underway with relevant stakeholders
-5. Capability Achieved
-* The DMS has been documented and published to all relevant stakeholders. The alignment of the DMS with IT, business and operations is verified
-6. Capability Enhanced
+| 1. Not Initiated | 2. Conceptual | 3. Developmental | 4. Defined | 5. Capability Achieved |  6. Capability Enhanced |
+| There is no data management strategy | Discussions about the role, function and structure of the DMS are underway | * The DMS concepts are being discussed in collaboration with relevant stakeholders | The working draft of the DMS is created. The draft has been aligned with business, IT and operations. Discussions are underway with relevant stakeholders
+| The DMS has been documented and published to all relevant stakeholders. The alignment of the DMS with IT, business and operations is verified |
 
