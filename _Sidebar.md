@@ -1,5 +1,5 @@
 [DC2](DC2)
-1. [DMS](DMS)
+1. [DMS](dc2/dms)
    1. [DMS1](DMS1)
    2. [DMS2](DMS2)
    3. [DMS3](DMS3)
